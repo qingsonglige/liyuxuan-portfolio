@@ -1,0 +1,6 @@
+assets/games/
+deploy_tencent.py
+.deploy-state.json
+使用说明.md
+tencent-key.txt
+__pycache__/
