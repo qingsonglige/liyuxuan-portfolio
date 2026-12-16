@@ -552,6 +552,15 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   flex-direction: column;
 }
 
+.progress {
+  padding-top: 30px;
+  padding-bottom: 100px;
+}
+
+.progress-card {
+  border-bottom: 1px solid var(--line);
+}
+
 .work-card {
   display: grid;
   grid-template-columns: minmax(0, 1.32fr) minmax(0, 0.88fr);
@@ -1282,6 +1291,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   .section { padding: 92px 0; }
   .docs { padding: 92px max(4vw, calc((100vw - 1240px) / 2)); }
   .section-head { margin-bottom: 44px; }
+  .progress { padding-top: 10px; padding-bottom: 70px; }
   .work-card { grid-template-columns: 1fr; gap: 30px; padding: 40px 0; }
   .work-index { top: -38px; right: 0; }
   .about-cards { grid-template-columns: 1fr; }
@@ -1308,6 +1318,14 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   .footer-note { display: none; }
   .contact { padding: 20px 0 92px; }
   .contact-inner { padding-top: 44px; }
+}
+
+@media (max-width: 400px) {
+  .nav { padding: 0 12px; }
+  .brand { gap: 8px; }
+  .brand-mark { width: 30px; height: 30px; font-size: 15px; }
+  .brand-text strong { font-size: 12px; letter-spacing: 0.08em; }
+  .nav-links { gap: 8px; font-size: 10px; letter-spacing: 0; }
 }
 
 @media (prefers-reduced-motion: reduce) {
