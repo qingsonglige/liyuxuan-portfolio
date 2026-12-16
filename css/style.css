@@ -719,6 +719,14 @@ h1, h2, h3, p, dl, dd { margin: 0; }
   gap: 10px;
 }
 
+.work-note {
+  flex-basis: 100%;
+  margin-top: 4px;
+  font-size: 12px;
+  line-height: 1.7;
+  color: var(--muted-2);
+}
+
 /* =========================================================
    Documents
    ========================================================= */
